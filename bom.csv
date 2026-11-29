@@ -1,0 +1,24 @@
+Item,Qty,Unit Price,Total,Link,Notes
+Adafruit Feather RP2040,1,11.950,11.95,https://www.adafruit.com/product/4884,
+Adafruit NeoMatrix 8x8 RGB,2,34.950,69.90,https://www.adafruit.com/product/1487,
+12mm Square Tactile Button Assortment (15 pack),1,5.950,5.95,https://www.adafruit.com/product/1010,"need 10, sold in 15 packs"
+Lithium Ion Battery 3.7V 2000mAh,2,12.500,25.00,https://www.adafruit.com/product/2011,need spare because 10h charging time w/ 200mA charger
+Feather Header Kit (12 + 16 pin female),1,0.950,0.95,https://www.adafruit.com/product/2886,socket the Feather
+Panasonic EEU-FR1A102 1000uF 10V,1,1.150,1.15,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1A102/9921022,
+PRPC040SAAN-RC 1x40 male header (2.54mm),1,1.230,1.23,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PRPC040SAAN-RC/2775214,"for panel headers j1-j3, break into 3"
+Little Rubber Bumper Feet - Pack of 4,1,0.950,0.95,https://www.adafruit.com/product/550,
+Würth 970150321 M3 x 15mm hex standoff (F-F),4,0.360,1.44,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970150321/6174788,"back plate mounting, four corners"
+Essentra 50M030050P006 M3 x 6mm nylon pan head screw,8,0.106,0.85,https://www.digikey.com/en/products/detail/essentra-components/50M030050P006/9677016,two per standoff
+500ASSP1M2QE slide switch,1,4.900,4.90,https://www.digikey.com/en/products/detail/e-switch/500ASSP1M2QE/378950,"3A rated, cheaper aren't rated high enough for what leds draw"
+Stackpole CF14JT330R 330 ohm 1/4W resistor,1,0.100,0.10,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT330R/1741399,
+Flush Cutters,1,7.250,7.25,https://www.adafruit.com/product/152,
+"Chip Quik NCSW.031 63/37 solder, 0.031"" (14g)",1,2.970,2.97,https://www.digikey.com/en/products/detail/chip-quik-inc/NCSW-031-0-5OZ/13531391,
+Q-MING 60W adjustable soldering iron kit,1,12.990,12.99,https://www.amazon.com/dp/B087767KNW,"includes stands, tips, rosin flux"
+"Duel box main PCB (JLCPCB, 2-layer, HASL)",1,14.300,14.30,https://jlcpcb.com/quote,"quote from gerbers.zip, 5pcs min"
+"Duel box back plate PCB (JLCPCB, 2-layer, HASL)",1,14.300,14.30,https://jlcpcb.com/quote,"quote from backplate-gerbers.zip, 5pcs min
+"
+JLCPCB shipping,1,30.400,30.40,https://jlcpcb.com/quote,"ups express saver with both boards, estimated at checkout"
+Adafruit shipping,1,19.840,19.84,https://www.adafruit.com/checkout,"ups ground with all adafruit items, estimated at checkout"
+DigiKey shipping,1,8.490,8.49,https://www.digikey.com/ordering/shoppingcart,"fedex ground, estimated at checkout"
+DigiKey estimated tariff,1,2.180,2.18,https://www.digikey.com/ordering/shoppingcart,estimated at checkout
+Total,,,237.09,,
