@@ -305,7 +305,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "backplate.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
